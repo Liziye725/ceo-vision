@@ -1,0 +1,16 @@
+{
+  "version":1,
+  "task":"ceo",
+  "plannedDate":"2027-01-01",
+  "startedAt":"2027-01-01T05:07:39.093Z",
+  "finishedAt":"2027-01-01T05:09:18.122Z",
+  "attempt":1,
+  "execution":"succeeded",
+  "research":"complete",
+  "archive":"verified",
+  "stage":"archive",
+  "completedUnits":1,
+  "reusedSources":0,
+  "issues":[],
+  "nextAction":"advance_topic"
+}
